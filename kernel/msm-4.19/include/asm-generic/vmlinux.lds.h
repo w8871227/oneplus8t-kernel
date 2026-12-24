@@ -661,6 +661,7 @@
 		. = ALIGN(PAGE_SIZE);					\
 		*(.dynbss)						\
 		*(BSS_MAIN)						\
+		KEEP(*(.bss.rtic))					\
 		*(COMMON)						\
 	}
 
