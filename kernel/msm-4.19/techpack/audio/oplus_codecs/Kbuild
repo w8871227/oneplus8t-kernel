@@ -1,0 +1,4 @@
+obj-y += audio_extend/
+obj-y += max989xx/
+obj-y += tfa98xx-v6/
+obj-y += ak4376/
